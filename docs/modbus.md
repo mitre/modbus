@@ -39,7 +39,7 @@ heatmap of plugin abilities is available to view [here](assets/heatmap.png).
 |[Modbus - Write Single Coil](#modbus---write-single-coil)  |Impair Process Control  | Modify Parameter  |T0836  |
 |[Modbus - Write Single Register](#modbus---write-single-register)  |Impair Process Control  | Modify Parameter  |T0836  |
 |[Modbus - Write Multiple Coils](#modbus---write-multiple-coils) |Impair Process Control  | Brute Force I/O  |T0806  |
-|[Modbus - Write Multiple Registers](#modbus---write-multiple-registers)  |Impair Process Control  | Brute Force I/O  |T0806  |
+|[Modbus - Write Multiple Registers](#modbus---write-multiple-registers)  |Impair Process Control  | Modify Parameter  |T0836  |
 |[Modbus - Fuzz Coils](#modbus---fuzz-coils)  |Impair Process Control  | Brute Force I/O  |T0806  |
 |[Modbus - Fuzz Registers](#modbus---fuzz-registers)  |Impair Process Control  | Brute Force I/O  |T0806  |
 
